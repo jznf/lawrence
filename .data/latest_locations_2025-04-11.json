@@ -1,0 +1,1 @@
+{"error":{"type":"validation-error","message":"Validation error.","details":{"endedAt":{"type":"invalid-datetime-format","args":{"format":"Y-m-d\\TH:i:s.000\\Z"}}}}}

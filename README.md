@@ -17,9 +17,12 @@ Initial goal: transform GPS traces into analyzable pace + stage metrics for all 
 | S2 | 2025-04-07 | TBD | ~40 km | 30° 43.4658′ N, 4° 19.2426′ W |
 | S3 | 2025-04-08 | TBD | ~37 km | 30° 43.5001′ N, 4° 19.2361′ W (loop) |
 | S4 (long) | 2025-04-09 – 10 | two-wave | ~82 km | 30° 58.3062′ N, 3° 54.5616′ W |
+| S5 | 2025-04-11 | two-wave | ~42 km | 30° 58.4274′ N, 3° 54.6078′ W (loop) |
 
 Finish detection: runner enters a **50 m radius** of the finish point, **≥ 1 h after distance-counter reset**.  
-Start time per runner is derived from the GPS distance-counter reset (~06:32 UTC for S1).
+Start time per runner is derived from the GPS distance-counter reset (~06:32 UTC for S1).  
+S4 uses 250 m radius, S5 uses 150 m radius (GPS route-matching offset).  
+S5 API data returns `distanceTraveled` in metres (vs km for S1–S4); `dist_divisor=1000` applied.
 
 **Non-runners excluded:** bibs ≥ 1000 (medical patrol) and SP* (spare trackers).  
 **Per-stage blacklist:** each stage has a `Sn_BLACKLIST` set in the notebook for manually
